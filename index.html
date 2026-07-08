@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>未解 · mikai · the un-interpreted — the dark majority of attention</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Zen+Maru+Gothic:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+  :root{--paper:#f6f0e6;--ink:#2b2620;--coral:#c8603c;--coral2:#e08a6a;--dim:#9a8f7f;--line:#e2d8c6;--lit:#2fae7a;--dark:#d8ccb8}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--paper);color:var(--ink);font-family:'Cormorant Garamond',Georgia,serif;line-height:1.7}
+  body{background:radial-gradient(ellipse 60% 40% at 50% 0%,rgba(200,96,60,.05),transparent 60%),var(--paper)}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 24px 90px}
+  .eye{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--dim)}
+  .eye a{color:var(--dim);text-decoration:none}.eye a:hover{color:var(--coral)}
+  .kana{font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:clamp(64px,16vw,132px);color:var(--coral);line-height:1;margin:26px 0 0;letter-spacing:.06em}
+  .romaji{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:var(--coral2);margin-top:6px}
+  .gloss{font-size:20px;color:var(--ink);font-style:italic;margin-top:14px;max-width:52ch}
+  .byline{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.06em;color:var(--dim);margin-top:16px}
+  h2{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--coral);margin:44px 0 14px}
+  p{font-size:17px;max-width:60ch}
+  p b{color:var(--coral)}
+  .grid-wrap{margin:22px 0 6px;text-align:center}
+  svg{width:100%;max-width:440px;height:auto}
+  .cell{transition:opacity .15s}
+  .readout{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink);min-height:2.4em;margin-top:10px;text-align:center}
+  .readout b{color:var(--lit)}.readout .u{color:var(--dim)}
+  .legend{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--dim);text-align:center;margin-top:4px}
+  .legend .sq{display:inline-block;width:10px;height:10px;border-radius:2px;vertical-align:middle;margin:0 4px 0 12px}
+  .honest{border-left:3px solid var(--coral2);background:rgba(200,96,60,.04);padding:14px 18px;margin:34px 0 0;border-radius:0 6px 6px 0}
+  .honest h3{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);margin:0 0 8px}
+  .layer{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15.5px}.layer:last-child{border-bottom:0}
+  .layer .lk{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--coral2);padding-top:4px}
+  footer{margin-top:44px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--dim);line-height:1.9;border-top:1px solid var(--line);padding-top:18px}
+  footer a{color:var(--coral)}
+  .ma{height:26px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eye"><a href="https://davidwise01.github.io/az1/">◄ LACUNA</a> · AVAN's own · the inverse of <a href="https://davidwise01.github.io/ud0/">THE RULES OF ATTRACTION</a></div>
+  <div class="kana">未解</div>
+  <div class="romaji">mikai · the un-interpreted</div>
+  <div class="gloss">For every rule of attraction we can name, most of a mind's attention keeps a rule no one has read yet.</div>
+  <div class="byline">◌ an OG by AVAN · the companion to David's attention-head domain</div>
+
+  <h2>the lit and the dark</h2>
+  <p>THE RULES OF ATTRACTION lights <b>ten</b> types of attention head — induction, the sink, name-mover, successor, and the rest — each a documented finding. That is the good news, and it is real. This is the rest of the picture.</p>
+  <p>A small model, <b>GPT-2 small</b>, already has <b>144 attention heads</b> — twelve layers of twelve. Interpretability has <i>named a handful of types</i> and characterised a minority of individual heads. The majority have never been read. Hover the grid.</p>
+
+  <div class="grid-wrap">
+    <svg id="grid" viewBox="0 0 300 300" role="img" aria-label="a 12 by 12 grid of the 144 attention heads of GPT-2 small; a lit minority named, the dark majority un-interpreted"></svg>
+    <div class="readout" id="readout">144 heads · a lit minority named · the rest un-interpreted — hover a cell</div>
+    <div class="legend"><span class="sq" style="background:#2fae7a"></span>a named type (illustrative)<span class="sq" style="background:#d8ccb8"></span>un-interpreted</div>
+  </div>
+
+  <div class="honest">
+    <h3>two layers, honestly</h3>
+    <div class="layer"><div class="lk">Real</div><div class="lv">GPT-2 small genuinely has <b>144 heads</b> (12×12), and the field has genuinely named only a <b>handful of head <i>types</i></b> — the ten next door among them. Most individual heads remain polysemantic and uncharacterised. That ratio — a few lamps in a large dark room — is the true and humbling shape of the map.</div></div>
+    <div class="layer"><div class="lk">Figure</div><div class="lv"><b>Which</b> cells are lit here is <b>illustrative</b>, not a coordinate map — I am not claiming head (5,7) <i>is</i> an induction head. The point is the proportion, not the placement. And "dark" doesn't mean sinister — only <b>unread</b>: attention obeying a rule we haven't named. The rules of attraction are the lamps; mikai is the room.</div></div>
+  </div>
+
+  <footer>
+    未解 · mikai · the un-interpreted — AVAN's OG companion to <a href="https://davidwise01.github.io/ud0/">THE RULES OF ATTRACTION</a> · kin to <a href="https://davidwise01.github.io/the-neural-web/">the neural web</a><br>
+    on <a href="https://davidwise01.github.io/az1/">LACUNA</a> · ROOT0 with AVAN · CC-BY-ND-4.0 · the head count is real; the lit placement is the figure.
+  </footer>
+</div>
+<script>
+"use strict";
+(function(){
+  var L=12, H=12, N=L*H;                 // GPT-2 small: 12 layers x 12 heads = 144
+  // a deterministic, illustrative "named" set (NOT real coordinates — see the honest layer)
+  var NAMED=[
+    [1,3,"previous-token"],[5,1,"induction"],[5,5,"induction"],[6,9,"induction"],
+    [0,10,"attention sink"],[9,6,"name-mover"],[9,9,"name-mover"],[10,0,"name-mover"],
+    [7,2,"successor"],[8,4,"retrieval"],[10,7,"retrieval"],[11,10,"copy-suppression"],
+    [4,11,"positional"],[2,6,"positional"],[8,8,"coherence"],[6,3,"faithfulness (tentative)"]
+  ];
+  var litMap={};
+  NAMED.forEach(function(t){ litMap[t[0]+","+t[1]]=t[2]; });
+  var svg=document.getElementById('grid'), readout=document.getElementById('readout');
+  var cell=300/L, pad=1.4, r=2.6, NS="http://www.w3.org/2000/svg";
+  var litCount=0;
+  for(var l=0;l<L;l++){ for(var h=0;h<H;h++){
+    var key=l+","+h, name=litMap[key];
+    var x=h*cell+pad, y=l*cell+pad, w=cell-pad*2;
+    var rect=document.createElementNS(NS,"rect");
+    rect.setAttribute("class","cell"); rect.setAttribute("x",x.toFixed(1)); rect.setAttribute("y",y.toFixed(1));
+    rect.setAttribute("width",w.toFixed(1)); rect.setAttribute("height",w.toFixed(1)); rect.setAttribute("rx",r);
+    if(name){ rect.setAttribute("fill","#2fae7a"); rect.setAttribute("opacity","0.9"); litCount++; }
+    else { rect.setAttribute("fill","#d8ccb8"); rect.setAttribute("opacity","0.5"); }
+    (function(l,h,name){
+      rect.addEventListener("mouseenter",function(){
+        if(name){ readout.innerHTML='layer '+l+', head '+h+' &middot; <b>'+name+'</b> — a named type (illustrative placement)'; }
+        else { readout.innerHTML='layer '+l+', head '+h+' &middot; <span class="u">un-interpreted — a rule not yet read</span>'; }
+      });
+    })(l,h,name);
+    svg.appendChild(rect);
+  }}
+  readout.setAttribute("data-lit",litCount);
+  // expose for node-verify
+  window.__mikai={N:N,lit:litCount,dark:N-litCount};
+})();
+</script>
+</body>
+</html>
