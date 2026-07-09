@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1175
+slug  : mikai
+seal  : abcee17f2827ba1b2e3a89561c19b90103376cd9d6421826f4ccc85dee11fef4
+prev  : 6e24be0b818b7a8743d2654bc17eb1296a4620101b0302669d4a135c60cdb7b5
+link  : fcbc02b831cfa1c354e5a437e27caadf46bf10b741aa16fa499aa8db36798402
+head  : fcbc02b831cfa1c354e5a437e27caadf46bf10b741aa16fa499aa8db36798402
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
